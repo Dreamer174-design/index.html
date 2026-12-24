@@ -1,0 +1,9 @@
+Orynva
+Copyright (c) 2026 Chris. All rights reserved.
+
+This software, including its source code, design, text, logo and name, is proprietary.
+No licence is granted to copy, modify, host, redistribute, sell, sublicense or create
+derivative works from any part of it without prior written permission from the owner.
+
+Users may use the hosted application for their own personal finance tracking only.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
